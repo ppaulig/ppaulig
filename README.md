@@ -2,10 +2,8 @@
 <!--  -->
 <img align="right" width=250px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
 
-**Técnica Universitaria en Programación** y actualmente estudiante de **Ingeniería en Sistemas de Información**.
+**Técnica Universitaria en Programación** y actualmente estudiante de **Ingeniería en Sistemas de Información**.  
    
-Trabajo en desarrollo web en proyectos freelance, centrándome en el **backend**, donde sigo aprendiendo a resolver problemas reales.
-
 *En este espacio vas a encontrar trabajos prácticos de la carrera, proyectos personales y experimentos en áreas que quiero empezar a explorar.*  
 ────୨ৎ────
   
