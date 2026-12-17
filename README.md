@@ -1,6 +1,6 @@
 <h1 align="center">Hola, soy Paula General</h1>
 <!--  -->
-<img align="right" width=250px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
+<img align="right" width=150px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
 
 **Técnica Universitaria en Programación** y actualmente estudiante de **Ingeniería en Sistemas de Información**.  
    
